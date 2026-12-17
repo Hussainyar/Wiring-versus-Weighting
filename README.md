@@ -13,20 +13,30 @@ We simulate recurrent excitation–inhibition networks of leaky integrate-and-fi
 pip install -r requirements.txt
 ```
 
+## Files
+
+| File | Description |
+|---|---|
+| `model.py` | Network model and parallel simulation |
+| `config.py` | Parameter sweeps for the two mechanisms |
+| `simulate.py` | Runs the simulations |
+| `fit.py` | Logistic-model fit |
+
+
 ## Usage
 
 ```bash
 # Inhibition via connection number
-python simulations/sim_connection_sweep.py
+python simulate.py connection --n 1000
 
 # Inhibition via synaptic strength
-python simulations/sim_strength_sweep.py
+python simulate.py strength --n 1000
 
 # Fit the logistic model and plot the results
-python analysis/fit_and_plot.py
+python plot_network_comparison.py --sizes 1000 5000
 ```
 
-The simulations require the connectivity files `connection1000_pinh_*.dat` in the working directory.
+The simulations read connectivity files `connection<N>_pinh_<p>.dat` from `connectivity/`. Run `python simulate.py -h` for all options.
 
 ## Citation
 
