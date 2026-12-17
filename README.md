@@ -3,7 +3,7 @@
 Code accompanying the manuscript
 
 > **Wiring versus Weighting: How Inhibitory Topology and Synaptic Efficacy Diverge in Shaping Network Excitability**
-> *Authors* (in preparation)
+
 
 This repository contains the simulation and analysis code used to compare two ways of setting the same mean inhibitory input in recurrent excitation–inhibition (E–I) networks of conductance-based leaky integrate-and-fire (LIF) neurons:
 
